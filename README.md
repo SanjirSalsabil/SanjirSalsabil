@@ -18,7 +18,7 @@
 
 ### 💫 About Me
 
-* 👋 Hi, I'm **Sanjir Salsabil** — a **Data Scientist, Machine Learning Specialist, and Agentic AI Builder** based in **Toronto, Canada**, with **7+ years of experience** across banking, healthcare, and public-sector analytics.
+* 👋 Hi, I'm **Sanjir Salsabil** — a **Data Scientist, Machine Learning Specialist, and Agentic AI Builder** based in **Canada**, with **7+ years of experience** across banking, healthcare, and public-sector analytics.
 * 🤖 Currently building **Multi-Agent AI & Supervisor-Orchestrated BI Systems** (LLM/RAG workflows with React frontends) alongside production predictive modeling and executive analytics.
 * 🧠 **Core Focus:** Agentic AI orchestration, RAG architectures, gradient-boosted tabular ML (`LightGBM` / `XGBoost`), SHAP explainability, probability calibration, and end-to-end MLOps on Microsoft Azure & Snowflake.
 * 🎓 **Education:** MSc in Data Science & Big Data Analytics (University of Alberta) · Continuing Advanced AI & Machine Learning (University of Toronto) · BSc in Computer Science (AI & Computational Intelligence).
@@ -87,5 +87,5 @@
 ---
 
 <p align="center">
-  <i>Always happy to connect on Agentic AI, applied Machine Learning, and Data Science leadership in Canada.</i>
+  <i>Always happy to connect on Agentic AI, applied Machine Learning, and Data Science leadership in Canada, U.S.A.</i>
 </p>
